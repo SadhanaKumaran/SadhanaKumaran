@@ -26,7 +26,7 @@ I’m a **Computer Science student** (CGPA 9.22) who loves learning something ne
 <td width="33%" valign="top">
 <h3 align="center">🌿 GardenDoc</h3>
 <p>Check a plant leaf for disease from a photo that stays on your device. Reached 92% test accuracy across 38 leaf classes.</p>
-<p align="center"><a href="https://gardendoc.vercel.app"><b>Live demo</b></a></p>
+<p align="center"><a href="https://gardendoc.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/SadhanaKumaran/GardenDoc"><b>Code</b></a></p>
 </td>
 <td width="33%" valign="top">
 <h3 align="center">🍽️ Restaurant Rating Analysis</h3>
