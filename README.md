@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:6A5ACD,100:FF7EB3&height=220&section=header&text=Sadhana%20Kumaran&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=Ask%20me%20anything.%20I%20answer%20in%20projects.&descSize=17&descAlignY=72" width="100%" alt="Sadhana Kumaran. Ask me anything, I answer in projects." />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:FF7EB3&height=220&section=header&text=Sadhana%20Kumaran&fontSize=48&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=Ask%20me%20anything.%20I%20answer%20in%20projects.&descSize=17&descAlignY=55" width="100%" alt="Sadhana Kumaran. Ask me anything, I answer in projects." />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=8A63D2&center=true&vCenter=true&width=560&lines=Computer+Science+Student;I+build+AI+tools+people+can+use;I+love+learning+and+explaining" alt="Computer Science student who builds AI tools and loves explaining" />
 
