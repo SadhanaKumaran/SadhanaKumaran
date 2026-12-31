@@ -8,46 +8,29 @@
 
 ## 👩‍💻 About Me
 
-I’m a **Computer Science student** (CGPA 9.22) who loves learning something new and helping others understand it. I test what AI gives me before trusting it.
+I’m a **Computer Science student** (CGPA 9.22) who builds useful AI tools and loves explaining them simply. Seeking a **Summer 2027 internship** in software, AI or data.
 
-- 🎓 B.E. CSE, Meenakshi Sundararajan Engineering College, Anna University (2025–2029)
-- 🌱 Learning data structures and algorithms in Java
-- 🤝 Seeking a **Summer 2027 internship** in software, AI or data
+## 🚀 Projects
 
-## 🚀 Top Projects
+**💬 SanaSQL**: ask your data questions in plain English, no SQL needed.<br/>
+[Live demo](https://sanasql.streamlit.app/) | [Code](https://github.com/SadhanaKumaran/sql-agent)
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<h3 align="center">💬 SanaSQL</h3>
-<p>Ask your data questions in plain English, no SQL needed. Answered 29 of 30 test questions correctly.</p>
-<p align="center"><a href="https://sanasql.streamlit.app/"><b>Live demo</b></a> · <a href="https://github.com/sadhanakumaran10-crypto/sql-agent"><b>Code</b></a></p>
-</td>
-<td width="33%" valign="top">
-<h3 align="center">🌿 Crop Disease Detection</h3>
-<p>Check a plant’s health from a leaf photo, with a confidence score. Covers 38 categories across 14 crop types.</p>
-</td>
-<td width="33%" valign="top">
-<h3 align="center">🍽️ Restaurant Rating Analysis</h3>
-<p>Explores what helps predict a restaurant’s rating, using data on 9,551 restaurants.</p>
-</td>
-</tr>
-</table>
+**🌿 GardenDoc**: check a plant leaf for disease by uploading a photo.<br/>
+[Live demo](https://gardendoc.vercel.app)
+<!-- To add the code link, paste this after the Live demo link and put in your repository name:
+ | [Code](https://github.com/SadhanaKumaran/REPO-NAME)
+-->
+
+**🍽️ Restaurant Rating Analysis**: explores what shapes a restaurant’s rating.
+<!-- To add the code link, remove these comment marks and put in your repository name:
+<br/>[Code](https://github.com/SadhanaKumaran/REPO-NAME)
+-->
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,py,c,sqlite,html,css,js,git,github&perline=9" alt="Java, Python, C, SQLite, HTML, CSS, JavaScript (basics), Git, GitHub" />
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![SQLGlot](https://img.shields.io/badge/SQLGlot-555555?style=flat-square)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
-![Power Query](https://img.shields.io/badge/Power_Query-117865?style=flat-square)
-![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=flat-square)
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,sqlite,pytorch,git,github&perline=10" alt="Python, Java, C, HTML, CSS, JavaScript (basics), SQLite, PyTorch, Git, GitHub" />
 
 </div>
 
@@ -61,10 +44,8 @@ I’m a **Computer Science student** (CGPA 9.22) who loves learning something ne
 
 <div align="center">
 
-Have a project idea or an internship opening? I’d love to hear from you.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/sadhanakumaran)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sadhanakumaran10@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6A5ACD?style=for-the-badge)](https://linkedin.com/in/sadhanakumaran)
+[![Email](https://img.shields.io/badge/Email-FF7EB3?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sadhanakumaran10@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:FF7EB3&height=100&section=footer" width="100%" alt="" />
 
